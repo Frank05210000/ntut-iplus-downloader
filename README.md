@@ -48,7 +48,7 @@
 
 ```bash
 # 1. 複製專案
-git clone https://github.com/<your-username>/ntut-iplus-downloader.git
+git clone https://github.com/Frank05210000/ntut-iplus-downloader.git
 cd ntut-iplus-downloader
 
 # 2. 編譯並封裝成原生 macOS .app
